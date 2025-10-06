@@ -10,6 +10,7 @@ const Navbar = () => {
       <header className="border-b">
         <div className="mx-auto max-w-7xl px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2">
+            
             <div className="h-8 w-8 rounded-full bg-black" />
             <Link to="/">
               <span className="text-xl font-semibold">ShopSwift</span>
